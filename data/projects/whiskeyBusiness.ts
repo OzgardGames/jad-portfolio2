@@ -19,7 +19,7 @@ export const whiskeyBusiness: Project = {
       "Level Design",
       "Tools",
     ],
-    image: "/menus/landing.webp",
+    image: "/projects/whiskey/hero.webp",
     accent: "#5f8f7b",
     infoBg: "#632d4c",
     duration: "4 Months",

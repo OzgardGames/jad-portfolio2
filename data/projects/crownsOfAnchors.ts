@@ -21,7 +21,7 @@ export const crownsOfAnchors: Project = {
       "Tools",
     ],
 
-    image: "/menus/coa.webp",
+    image: "/projects/crowns/hero.webp",
     accent: "#d85b19",
     infoBg: "#21492e",
     duration: "8 Months",
@@ -159,6 +159,11 @@ export const crownsOfAnchors: Project = {
           ],
           steps: [
             {
+              image: "/projects/crowns/prototyping.webp",
+              label: "Prototype",
+              caption: "In-game prototype with squad UI.",
+            },
+            {
               image: "/projects/crowns/ui-concepts.jpg",
               label: "Concept",
               caption: "UI direction and layout.",
@@ -223,6 +228,11 @@ export const crownsOfAnchors: Project = {
               // MISSING FILE step: "/projects/crowns/nodes-dissolve.png" (Interaction / Dissolve effect.)
               // MISSING FILE step: "/projects/crowns/nodes-types.png" (Node Types / Gameplay nodes.)
               // MISSING FILE step: "/projects/crowns/nodes-dissolve.png" (Interaction / Dissolve effect.)
+            {
+              image: "/projects/crowns/Meadow BoardSpace.jpg",
+              label: "Board Space Concepts",
+              caption: "Battle, basic, shop and border spaces.",
+            },
           ],
         },
       },
@@ -268,6 +278,21 @@ export const crownsOfAnchors: Project = {
               image: "/projects/crowns/cell-bombing.png",
               label: "Cell Bombing",
               caption: "Break repetition.",
+            },
+            {
+              image: "/projects/crowns/distance-tiling.png",
+              label: "Distance Tiling",
+              caption: "With and without distance tiling.",
+            },
+            {
+              image: "/projects/crowns/materials.png",
+              label: "Materials",
+              caption: "Grass, dirt and wood materials.",
+            },
+            {
+              image: "/projects/crowns/environment.png",
+              label: "Environment",
+              caption: "Stylized environment scene.",
             },
           ],
         },
