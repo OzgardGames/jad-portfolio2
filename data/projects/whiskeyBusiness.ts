@@ -135,7 +135,7 @@ export const whiskeyBusiness: Project = {
                 "The Xray, Toon and Outline Post Process Materials, use custom Stencil to render at different passes and allow full control during gameplay. The toon shader allow accessible control on Light and Shadow Colors event at Runtime",
             },
             {
-              image: "/projects/whiskey/hover.gif",
+              video: "/projects/whiskey/hover.mp4",
               caption:
                 "Spawned weapons use a hovering material effect with bounce and rotation to make pickups visually attractive and easy to spot.",
             },
@@ -164,17 +164,17 @@ export const whiskeyBusiness: Project = {
                 "Weapons were socketed and integrated so they attached cleanly and supported physical interaction during combat.",
             },
             {
-              image: "/projects/whiskey/carry.gif",
+              video: "/projects/whiskey/carry.mp4",
               caption:
                 "Carry and throw interactions were adjusted to improve weight, timing, and overall responsiveness.",
             },
             {
-              image: "/projects/whiskey/ragdoll.gif",
+              video: "/projects/whiskey/ragdoll.mp4",
               caption:
                 "The ragdoll system transitions from animation to physics and back into a context-appropriate recovery.",
             },
             {
-              image: "/projects/whiskey/getup.gif",
+              video: "/projects/whiskey/getup.mp4",
               caption:
                 "Recovery logic accounts for whether the character lands face-up or face-down to select the right get-up behavior.",
             },
@@ -242,12 +242,12 @@ export const whiskeyBusiness: Project = {
                 "Modular tavern props were created to support the cowboy theme and speed up scene construction.",
             },
             {
-              image: "/projects/whiskey/planks.gif",
+              video: "/projects/whiskey/planks.mp4",
               caption:
                 "A procedural plank placement tool sampled from four plank variations to build flooring with faster iteration and better visual variety.",
             },
             {
-              image: "/projects/whiskey/vfx-lighting.gif",
+              video: "/projects/whiskey/vfx-lighting.mp4",
               caption:
                 "Dust VFX, post-processing, and lighting passes were used to strengthen atmosphere and unify the visual presentation.",
             },

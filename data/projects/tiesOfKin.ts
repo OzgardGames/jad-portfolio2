@@ -45,43 +45,43 @@ export const tiesOfKin: Project ={
           ],
           steps: [
             {
-              image: "/projects/ties/Idle.gif",
+              video: "/projects/ties/Idle.mp4",
               label: "Idle",
               caption:
                 "Idle animation establishing the character’s hand-drawn personality and silhouette.",
             },
             {
-              image: "/projects/ties/Move.gif",
+              video: "/projects/ties/Move.mp4",
               label: "Move",
               caption:
                 "Core movement loop focused on responsive control and readable motion.",
             },
             {
-              image: "/projects/ties/Jump.gif",
+              video: "/projects/ties/Jump.mp4",
               label: "Jump",
               caption:
                 "Jump timing tuned to feel immediate and readable during traversal.",
             },
             {
-              image: "/projects/ties/WallSlide.gif",
+              video: "/projects/ties/WallSlide.mp4",
               label: "Wall Slide",
               caption:
                 "Wall slide behavior used to control descent and support chaining into other actions.",
             },
             {
-              image: "/projects/ties/Crouch_Idle.gif",
+              video: "/projects/ties/Crouch_Idle.mp4",
               label: "Crouch Idle",
               caption:
                 "Crouch idle state supporting grounded readability and lower-profile interactions.",
             },
             {
-              image: "/projects/ties/Crouch_Walk.gif",
+              video: "/projects/ties/Crouch_Walk.mp4",
               label: "Crouch Walk",
               caption:
                 "Crouch movement maintains control while shifting the player into a more careful traversal state.",
             },
             {
-              image: "/projects/ties/Fall.gif",
+              video: "/projects/ties/Fall.mp4",
               label: "Fall",
               caption:
                 "Falling state tuned with speed limits and smoothing to keep motion readable and consistent.",
@@ -107,37 +107,37 @@ export const tiesOfKin: Project ={
           ],
           steps: [
             {
-              image: "/projects/ties/Dash.gif",
+              video: "/projects/ties/Dash.mp4",
               label: "Dash",
               caption:
                 "Dash used to extend traversal options and increase movement expression.",
             },
             {
-              image: "/projects/ties/DoubleJump.gif",
+              video: "/projects/ties/DoubleJump.mp4",
               label: "Double Jump",
               caption:
                 "Double jump adds aerial flexibility and supports ability chaining.",
             },
             {
-              image: "/projects/ties/Flight.gif",
+              video: "/projects/ties/Flight.mp4",
               label: "Flight",
               caption:
                 "Chargeable vertical burst that can also be used in midair.",
             },
             {
-              image: "/projects/ties/JumpBoost.gif",
+              video: "/projects/ties/JumpBoost.mp4",
               label: "Jump Boost",
               caption:
                 "Jump boost extends upward mobility and creates more traversal variation.",
             },
             {
-              image: "/projects/ties/TailSpin.gif",
+              video: "/projects/ties/TailSpin.mp4",
               label: "Tail Spin",
               caption:
                 "Tailspin pogo mechanic turns hazardous surfaces into traversal opportunities.",
             },
             {
-              image: "/projects/ties/Dive.gif",
+              video: "/projects/ties/Dive.mp4",
               label: "Dive",
               caption:
                 "Dive ability is used to bounce or break specific platforms and surfaces.",
@@ -163,25 +163,25 @@ export const tiesOfKin: Project ={
           ],
           steps: [
             {
-              image: "/projects/ties/Feather.gif",
+              video: "/projects/ties/Feather.mp4",
               label: "Feather",
               caption:
                 "Feather ability used to trigger environment-based reactions such as lifting, moving, creating, or projecting platforms.",
             },
             {
-              image: "/projects/ties/Scream.gif",
+              video: "/projects/ties/Scream.mp4",
               label: "Scream",
               caption:
                 "Scream ability used to interact directly with objects in the environment.",
             },
             {
-              image: "/projects/ties/Echo.gif",
+              video: "/projects/ties/Echo.mp4",
               label: "Voice Steal",
               caption:
                 "Voice stealing changes how the scream reacts, altering the resulting interaction.",
             },
             {
-              image: "/projects/ties/PortalSwing.gif",
+              video: "/projects/ties/PortalSwing.mp4",
               label: "Portal Disc",
               caption:
                 "Magical disc opens portal-based traversal opportunities and repositioning paths.",
