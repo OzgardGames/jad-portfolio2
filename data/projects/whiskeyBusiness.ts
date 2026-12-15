@@ -106,7 +106,7 @@ export const whiskeyBusiness: Project = {
         image: "/projects/whiskey/shader.webp",
         breakdownStyle: "technical",
         breakdown: {
-          video: "/projects/whiskey/videos/shaders.mp4",
+          video: "/projects/whiskey/videos/Shaders.mp4",
           notes: [
             "The toon shader gave direct control over how light and shadow bands behaved.",
             "The X-ray effect helped preserve readability when characters moved behind walls.",
