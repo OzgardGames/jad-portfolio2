@@ -1,6 +1,6 @@
-import type { Project } from "./types";
+import type { ProjectData } from "./types";
 
-export const tiesOfKin: Project ={
+export const tiesOfKin: ProjectData ={
     id: "ties-of-kin",
     title: "Ties of Kin",
     year: "2023",
@@ -10,7 +10,6 @@ export const tiesOfKin: Project ={
       "Gameplay-focused hand-drawn platformer prototype centered on responsiveness, player control, and systemic abilities.",
     longDescription:
       "Gameplay-first prototype focused on movement responsiveness, player control, level design, and expressive mechanics.",
-    categories: ["Gameplay", "Animation", "Level Design"],
     image: "/menus/about.webp",
     accent: "#8b6a3e",
     infoBg: "#3b3b3b",
@@ -28,6 +27,7 @@ export const tiesOfKin: Project ={
     sections: [
       {
         id: "movement-feel",
+        categories: ["Gameplay", "Animation"],
         title: "Movement & Responsiveness",
         text:
           "A player controller designed around responsiveness and control, using techniques like input buffering, coyote time, and velocity tuning to create a fluid and forgiving movement experience.",
@@ -92,6 +92,7 @@ export const tiesOfKin: Project ={
 
       {
         id: "ability-system",
+        categories: ["Gameplay"],
         title: "Ability System",
         text:
           "A layered ability system allowing the player to chain actions and express movement through a wide range of mechanics.",
@@ -148,6 +149,7 @@ export const tiesOfKin: Project ={
 
       {
         id: "interaction-system",
+        categories: ["Gameplay"],
         title: "Environment Interaction System",
         text:
           "Abilities extend beyond movement by interacting directly with the environment, enabling systemic gameplay and puzzle-like interactions.",
@@ -192,6 +194,7 @@ export const tiesOfKin: Project ={
 
       {
         id: "level-design",
+        categories: ["Level Design"],
         title: "Level Design & Prototyping",
         text:
           "Multiple test environments were created to validate mechanics, refine gameplay feel, and explore how systems interact in level design.",

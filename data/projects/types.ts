@@ -9,6 +9,9 @@ export type ProjectCategory =
   | "Level Design"
   | "Tools";
 
+/** A real tag. "All" is only a filter option, never a tag. */
+export type Category = Exclude<ProjectCategory, "All">;
+
 export type BreakdownStep = {
   image?: string;
   video?: string;
@@ -23,9 +26,12 @@ export type ProjectSectionBreakdown = {
 };
 
 export type ProjectSection = {
+  /** Also the URL anchor: /menu/projects/<project>#<id> */
   id: string;
   title: string;
   text: string;
+  /** What this section actually demonstrates. Project tags are derived from these. */
+  categories: Category[];
   image?: string;
   breakdownStyle?: "technical" | "visual";
   breakdown: ProjectSectionBreakdown;
@@ -39,7 +45,8 @@ export type Project = {
   role: string;
   description: string;
   longDescription: string;
-  categories: ProjectCategory[];
+  /** Derived: union of section categories (see data/projects/index.ts). */
+  categories: Category[];
   image: string;
   accent: string;
   infoBg: string;
@@ -51,3 +58,6 @@ export type Project = {
   myRole?: string;
   breakdownStyle?: "technical" | "visual";
 };
+
+/** Shape of the per-project data files. Project categories are not hand-written. */
+export type ProjectData = Omit<Project, "categories">;

@@ -1,6 +1,6 @@
-import type { Project } from "./types";
+import type { ProjectData } from "./types";
 
-export const whiskeyBusiness: Project = {
+export const whiskeyBusiness: ProjectData = {
     id: "whiskey-business",
     title: "Whiskey Business",
     year: "2025",
@@ -10,15 +10,6 @@ export const whiskeyBusiness: Project = {
       "Stylized party brawler featuring shared character rigs, shader-based gameplay readability, and physics-driven combat systems.",
     longDescription:
       "Whiskey Business is a stylized cowboy tavern party brawler where four bottle-inspired characters fight until only one remains. Built in a team of 6 over roughly 4 months alongside classes and part-time work, the project focused on readable combat, exaggerated physics, and strong visual identity.",
-    categories: [
-      "Technical Art",
-      "Gameplay",
-      "Shaders",
-      "Rigging",
-      "Animation",
-      "Level Design",
-      "Tools",
-    ],
     image: "/menus/landing.webp",
     accent: "#5f8f7b",
     infoBg: "#632d4c",
@@ -51,6 +42,7 @@ export const whiskeyBusiness: Project = {
     sections: [
       {
         id: "character-pipeline",
+        categories: ["Rigging", "Animation", "Technical Art"],
         title: "Shared Character Pipeline",
         text:
           "I created the four playable characters from modeling through animation, then designed a shared rig structure so they could all reuse the same animation set while maintaining distinct silhouettes and personalities.",
@@ -100,6 +92,7 @@ export const whiskeyBusiness: Project = {
       },
       {
         id: "shader-readability",
+        categories: ["Shaders", "Technical Art"],
         title: "Shader-Based Readability Systems",
         text:
           "I created multiple material systems to improve stylization and gameplay clarity, including a custom toon shader, an X-ray wall-visibility effect, and outline feedback for interactable props.",
@@ -144,6 +137,7 @@ export const whiskeyBusiness: Project = {
       },
       {
         id: "physics-combat",
+        categories: ["Gameplay", "Technical Art"],
         title: "Physics-Driven Combat Interactions",
         text:
           "I worked on weapon handling, carrying, throwing, and ragdoll transitions so the game’s exaggerated combat still felt grounded and responsive.",
@@ -183,6 +177,7 @@ export const whiskeyBusiness: Project = {
       },
       {
         id: "gameplay-programming",
+        categories: ["Gameplay"],
         title: "Gameplay Programming",
         text:
           "Beyond technical art, I implemented a few core gameplay behaviors directly in Unreal, including dash and ragdoll-related logic tied to combat feel.",
@@ -217,6 +212,7 @@ export const whiskeyBusiness: Project = {
       },
       {
         id: "environment-tooling",
+        categories: ["Tools", "Level Design", "Technical Art"],
         title: "Environment Art, Tooling & Atmosphere",
         text:
           "I contributed to the cowboy tavern environment through modular prop creation, level blockout, a procedural plank tool, simple atmospheric VFX, and lighting polish.",

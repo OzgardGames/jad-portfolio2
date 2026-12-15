@@ -1,6 +1,6 @@
-import type { Project } from "./types";
+import type { ProjectData } from "./types";
 
-export const crownsOfAnchors: Project = {
+export const crownsOfAnchors: ProjectData = {
     id: "crowns-of-anchors",
     title: "Crowns of Anchors",
     year: "2026",
@@ -10,16 +10,6 @@ export const crownsOfAnchors: Project = {
       "Stylized roguelike RPG centered on gameplay-driven visual systems, full UI implementation, shader-based readability, and production-ready pipelines.",
     longDescription:
       "Crowns of Anchors is an 8-month capstone project developed by a team of 12. I worked across art direction, technical art, and Blueprint programming, focusing on building gameplay-driven systems, implementing a full UI pipeline, creating shaders for readability, and ensuring asset integration between DCC tools and Unreal Engine.",
-
-    categories: [
-      "Technical Art",
-      "Shaders",
-      "Rigging",
-      "Animation",
-      "Gameplay",
-      "Level Design",
-      "Tools",
-    ],
 
     image: "/menus/coa.webp",
     accent: "#d85b19",
@@ -60,6 +50,7 @@ export const crownsOfAnchors: Project = {
     sections: [
       {
         id: "visual-direction",
+        categories: [],
         title: "Visual Direction & Art Leadership",
         text:
           "Defined the visual identity through documentation, concepts, and art direction across the team.",
@@ -144,6 +135,7 @@ export const crownsOfAnchors: Project = {
 
       {
         id: "ui-systems",
+        categories: ["Gameplay"],
         title: "UI Design & Gameplay Systems",
         text:
           "Full UI system designed and implemented from concept to gameplay integration, including squad management and dynamic feedback.",
@@ -204,6 +196,7 @@ export const crownsOfAnchors: Project = {
 
       {
         id: "board-system",
+        categories: ["Gameplay", "Shaders", "Technical Art"],
         title: "Board System & Node Interactions",
         text:
           "Node-based gameplay system with visual feedback, shaders, and proximity-based interactions.",
@@ -253,6 +246,7 @@ export const crownsOfAnchors: Project = {
 
       {
         id: "shader-systems",
+        categories: ["Shaders", "Technical Art"],
         title: "Shader & Material Systems",
         text:
           "Shaders built for readability and stylization.",
@@ -282,6 +276,7 @@ export const crownsOfAnchors: Project = {
 
       {
         id: "environment-tech",
+        categories: ["Shaders", "Technical Art"],
         title: "Environment & Materials",
         text:
           "Stylized environment using hand-painted textures and procedural material techniques.",
@@ -311,6 +306,7 @@ export const crownsOfAnchors: Project = {
 
       {
         id: "character-pipeline",
+        categories: ["Rigging", "Animation", "Technical Art"],
         title: "Character Pipeline",
         text:
           "Character creation, rigging, animation, and integration.",
@@ -340,6 +336,7 @@ export const crownsOfAnchors: Project = {
 
       {
         id: "camera-system",
+        categories: ["Gameplay"],
         title: "Camera Systems",
         text:
           "Smooth camera movement, zoom, and collision handling.",

@@ -1,6 +1,6 @@
-import type { Project } from "./types";
+import type { ProjectData } from "./types";
 
-export const whispers: Project = {
+export const whispers: ProjectData = {
     id: "whispers",
     title: "Whispers of the Djinn",
     year: "2025",
@@ -10,7 +10,6 @@ export const whispers: Project = {
       "Co-op stealth prototype focused on shader-driven gameplay and multiplayer systems.",
     longDescription:
       "Whispers of the Djinn is a cooperative stealth prototype centered on atmosphere, shader-driven interaction, and role-based multiplayer gameplay inspired by Little Nightmares and Reanimal.",
-    categories: ["Technical Art", "Gameplay", "Shaders", "Level Design"],
     image: "/menus/wod.webp",
     accent: "#1f3b4d",
     infoBg: "rgb(26, 50, 66)",
@@ -34,6 +33,7 @@ export const whispers: Project = {
     sections: [
       {
         id: "reveal-system",
+        categories: ["Shaders", "Technical Art", "Gameplay"],
         title: "Shader-Based Reveal System",
         text:
           "A lantern-driven material system where hidden objects are revealed only under the correct light conditions.",
@@ -77,6 +77,7 @@ export const whispers: Project = {
       },
       {
         id: "level-blockout",
+        categories: ["Level Design"],
         title: "Level Blockout & Atmosphere",
         text:
           "Level prototype used to test tension, readability, scale, and mood inside a stealth-focused environment.",
@@ -115,6 +116,7 @@ export const whispers: Project = {
       },
       {
         id: "multiplayer-role-system",
+        categories: ["Gameplay"],
         title: "Multiplayer Role System",
         text:
           "A two-player setup where each controller spawns and possesses the correct role to support asymmetric cooperation.",
@@ -143,6 +145,7 @@ export const whispers: Project = {
       },
       {
         id: "replicated-interactions",
+        categories: ["Gameplay"],
         title: "Replicated Interaction Systems",
         text:
           "Early replicated behaviours used to validate shared interaction across clients.",

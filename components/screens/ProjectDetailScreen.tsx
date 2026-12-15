@@ -28,7 +28,32 @@ export default function ProjectDetailScreen({ projectId, onBack }: Props) {
 
   const [openSectionId, setOpenSectionId] = useState<string | null>(null);
   const [lightbox, setLightbox] = useState<LightboxState>(null);
+  const [copiedSectionId, setCopiedSectionId] = useState<string | null>(null);
   const sectionRefs = useRef<Record<string, HTMLElement | null>>({});
+
+  // Deep links: /menu/projects/<id>#<section-id> opens that section and
+  // scrolls to it, on first load and on in-page hash changes.
+  useEffect(() => {
+    if (!project) return;
+
+    const openFromHash = () => {
+      const id = decodeURIComponent(window.location.hash.slice(1));
+      if (!id || !project.sections.some((s) => s.id === id)) return;
+
+      setOpenSectionId(id);
+      // Wait for the open/layout animation before scrolling.
+      window.setTimeout(() => {
+        sectionRefs.current[id]?.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        });
+      }, 120);
+    };
+
+    openFromHash();
+    window.addEventListener("hashchange", openFromHash);
+    return () => window.removeEventListener("hashchange", openFromHash);
+  }, [project]);
 
   useEffect(() => {
     if (!lightbox) return;
@@ -98,12 +123,67 @@ export default function ProjectDetailScreen({ projectId, onBack }: Props) {
     );
   }
 
-  const toggleSection = (sectionId: string) => {
-    setOpenSectionId((current) => (current === sectionId ? null : sectionId));
+  // Keep the address bar in sync without adding history entries or jumping.
+  const setHash = (sectionId: string | null) => {
+    const url = `${window.location.pathname}${window.location.search}${
+      sectionId ? `#${sectionId}` : ""
+    }`;
+    window.history.replaceState(window.history.state, "", url);
   };
+
+  const toggleSection = (sectionId: string) => {
+    const next = openSectionId === sectionId ? null : sectionId;
+    setOpenSectionId(next);
+    setHash(next);
+  };
+
+  const copySectionLink = async (sectionId: string) => {
+    const url = `${window.location.origin}${window.location.pathname}#${sectionId}`;
+    try {
+      await navigator.clipboard.writeText(url);
+      setCopiedSectionId(sectionId);
+      window.setTimeout(() => setCopiedSectionId(null), 1600);
+    } catch {
+      setHash(sectionId);
+    }
+  };
+
+  const renderSectionTags = (categories: string[], onDark: boolean) =>
+    categories.length > 0 && (
+      <div className="mt-4 flex flex-wrap gap-2">
+        {categories.map((category) => (
+          <span
+            key={category}
+            className={`rounded-full border px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.12em] ${
+              onDark
+                ? "border-white/20 bg-white/10 text-white/90"
+                : "border-[#c7cbc3] bg-white/60 text-[#314038]"
+            }`}
+          >
+            {category}
+          </span>
+        ))}
+      </div>
+    );
+
+  const renderCopyLink = (sectionId: string, onDark: boolean) => (
+    <button
+      type="button"
+      onClick={() => copySectionLink(sectionId)}
+      className={`ml-3 inline-flex items-center rounded-full px-4 py-3 text-xs font-semibold uppercase tracking-[0.14em] transition ${
+        onDark
+          ? "text-white/70 hover:text-white"
+          : "text-[#94a394] hover:text-[#d85b19]"
+      }`}
+      aria-label={`Copy link to ${sectionId}`}
+    >
+      {copiedSectionId === sectionId ? "Copied" : "# Copy link"}
+    </button>
+  );
 
   const closeSectionAndScrollToHeader = (sectionId: string) => {
     setOpenSectionId(null);
+    setHash(null);
 
     window.setTimeout(() => {
       const el = sectionRefs.current[sectionId];
@@ -315,10 +395,11 @@ export default function ProjectDetailScreen({ projectId, onBack }: Props) {
               return (
                 <section
                   key={section.id}
+                  id={section.id}
                   ref={(el) => {
                     sectionRefs.current[section.id] = el;
                   }}
-                  className={`overflow-hidden rounded-[2rem] border transition-all duration-300 ${
+                  className={`scroll-mt-6 overflow-hidden rounded-[2rem] border transition-all duration-300 ${
                     isOpen
                       ? "border-[#18251f]/18 bg-[#ece6db] shadow-[0_24px_70px_rgba(24,37,31,0.14)] ring-1 ring-black/6"
                       : "border-black/8 bg-white/70 shadow-[0_12px_40px_rgba(0,0,0,0.05)]"
@@ -396,7 +477,9 @@ export default function ProjectDetailScreen({ projectId, onBack }: Props) {
                                 {section.text}
                               </motion.p>
 
-                              <div className="mt-8">
+                              {renderSectionTags(section.categories, true)}
+
+                              <div className="mt-8 flex flex-wrap items-center">
                                 <motion.div
                                   layoutId={`button-wrap-${section.id}`}
                                   transition={TRANSITION}
@@ -411,6 +494,7 @@ export default function ProjectDetailScreen({ projectId, onBack }: Props) {
                                     Hide Breakdown
                                   </motion.button>
                                 </motion.div>
+                                {renderCopyLink(section.id, true)}
                               </div>
                             </div>
                           </div>
@@ -448,7 +532,9 @@ export default function ProjectDetailScreen({ projectId, onBack }: Props) {
                               {section.text}
                             </motion.p>
 
-                            <div className="mt-8">
+                            {renderSectionTags(section.categories, false)}
+
+                            <div className="mt-8 flex flex-wrap items-center">
                               <motion.div
                                 layoutId={`button-wrap-${section.id}`}
                                 transition={TRANSITION}
@@ -463,6 +549,7 @@ export default function ProjectDetailScreen({ projectId, onBack }: Props) {
                                   View Breakdown
                                 </motion.button>
                               </motion.div>
+                              {renderCopyLink(section.id, false)}
                             </div>
                           </div>
                         </motion.div>

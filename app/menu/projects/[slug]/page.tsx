@@ -1,7 +1,8 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProjectDetailScreen from "@/components/screens/ProjectDetailScreen";
 import RouteFade from "@/components/RouteFade";
-import { projects } from "@/data/projects";
+import { getProject, projects } from "@/data/projects";
 
 type Props = {
   params: Promise<{
@@ -9,10 +10,42 @@ type Props = {
   }>;
 };
 
+export function generateStaticParams() {
+  return projects.map((project) => ({ slug: project.id }));
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const project = getProject(slug);
+  if (!project) return {};
+
+  const title = `${project.title} · ${project.role}`;
+  // Note: #section anchors never reach the server, so every section link
+  // shares this project-level preview.
+  const description = `${project.description} ${project.engine}, ${project.team.toLowerCase()}, ${project.duration.toLowerCase()}.`;
+
+  return {
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      type: "article",
+      images: [{ url: project.image, alt: project.title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [project.image],
+    },
+  };
+}
+
 export default async function ProjectDetailPage({ params }: Props) {
   const { slug } = await params;
 
-  const project = projects.find((item) => item.id === slug);
+  const project = getProject(slug);
 
   if (!project) {
     notFound();

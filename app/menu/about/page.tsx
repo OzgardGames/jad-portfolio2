@@ -1,7 +1,12 @@
-"use client";
-
+import type { Metadata } from "next";
 import AboutScreen from "@/components/screens/AboutScreen";
 import RouteFade from "@/components/RouteFade";
+
+export const metadata: Metadata = {
+  title: "About",
+  description:
+    "Background, contact details and resume for Jad Boukentar, technical artist and gameplay programmer.",
+};
 
 export default function AboutPage() {
   return (

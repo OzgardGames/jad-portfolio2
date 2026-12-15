@@ -1,3 +1,5 @@
+"use client";
+
 import { Mail, FolderGit2, Brush, Link } from "lucide-react";
 import { useRouter } from "next/navigation";
 

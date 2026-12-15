@@ -1,11 +1,15 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { motion } from "framer-motion";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import {
+  categoryFromSlug,
+  categorySlug,
   projectFilters,
   projects,
+  sectionsForCategory,
+  type Project,
   type ProjectCategory,
 } from "@/data/projects";
 
@@ -19,13 +23,31 @@ export default function ProjectsHandScreen({
   onOpenProject,
 }: Props) {
   const router = useRouter();
-  const [activeFilter, setActiveFilter] = useState<ProjectCategory>("All");
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+  // The URL is the source of truth so filtered views can be shared:
+  // /menu/projects?category=shaders
+  const activeFilter = categoryFromSlug(searchParams.get("category"));
   const [hoveredId, setHoveredId] = useState<string | null>(null);
 
-  const filteredProjects = useMemo(() => {
-    if (activeFilter === "All") return projects;
-    return projects.filter((project) => project.categories.includes(activeFilter));
-  }, [activeFilter]);
+  const setActiveFilter = (filter: ProjectCategory) => {
+    const params = new URLSearchParams(searchParams.toString());
+    if (filter === "All") params.delete("category");
+    else params.set("category", categorySlug(filter));
+    const query = params.toString();
+    router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
+  };
+
+  // With a filter active, lead with the matching tag on each card.
+  const cardCategories = (project: Project) =>
+    activeFilter === "All" || !project.categories.includes(activeFilter)
+      ? project.categories
+      : [activeFilter, ...project.categories.filter((c) => c !== activeFilter)];
+
+  const filteredProjects =
+    activeFilter === "All"
+      ? projects
+      : projects.filter((project) => project.categories.includes(activeFilter));
 
   const handleBack = () => {
     if (onBack) {
@@ -42,7 +64,14 @@ export default function ProjectsHandScreen({
       return;
     }
 
-    router.push(`/menu/projects/${projectId}`);
+    // From a filtered view, land on (and open) the first section that matches.
+    const project = projects.find((p) => p.id === projectId);
+    const match =
+      project && activeFilter !== "All"
+        ? sectionsForCategory(project, activeFilter)[0]
+        : undefined;
+
+    router.push(`/menu/projects/${projectId}${match ? `#${match.id}` : ""}`);
   };
 
   return (
@@ -176,10 +205,14 @@ export default function ProjectsHandScreen({
                         </p>
 
                         <div className="mt-3 flex flex-wrap gap-1.5 xl:mt-4 xl:gap-2">
-                          {project.categories.slice(0, 3).map((category) => (
+                          {cardCategories(project).slice(0, 3).map((category) => (
                             <span
                               key={category}
-                              className="rounded-full border border-white/12 bg-white/10 px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.1em] text-white/90 backdrop-blur-sm xl:px-3 xl:text-[10px] xl:tracking-[0.12em]"
+                              className={`rounded-full border px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.1em] text-white/90 backdrop-blur-sm xl:px-3 xl:text-[10px] xl:tracking-[0.12em] ${
+                                category === activeFilter
+                                  ? "border-[#d85b19] bg-[#d85b19]/80"
+                                  : "border-white/12 bg-white/10"
+                              }`}
                             >
                               {category}
                             </span>
