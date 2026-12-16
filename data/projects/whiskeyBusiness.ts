@@ -10,7 +10,7 @@ export const whiskeyBusiness: ProjectData = {
       "Stylized party brawler featuring shared character rigs, shader-based gameplay readability, and physics-driven combat systems.",
     longDescription:
       "Whiskey Business is a stylized cowboy tavern party brawler where four bottle-inspired characters fight until only one remains. Built in a team of 6 over roughly 4 months alongside classes and part-time work, the project focused on readable combat, exaggerated physics, and strong visual identity.",
-    image: "/menus/landing.webp",
+    image: "/projects/whiskey/hero.webp",
     accent: "#5f8f7b",
     infoBg: "#632d4c",
     duration: "4 Months",
@@ -99,7 +99,7 @@ export const whiskeyBusiness: ProjectData = {
         image: "/projects/whiskey/shader.webp",
         breakdownStyle: "technical",
         breakdown: {
-          video: "/projects/whiskey/videos/shaders.mp4",
+          video: "/projects/whiskey/videos/Shaders.mp4",
           notes: [
             "The toon shader gave direct control over how light and shadow bands behaved.",
             "The X-ray effect helped preserve readability when characters moved behind walls.",

@@ -11,7 +11,7 @@ export const crownsOfAnchors: ProjectData = {
     longDescription:
       "Crowns of Anchors is an 8-month capstone project developed by a team of 12. I worked across art direction, technical art, and Blueprint programming, focusing on building gameplay-driven systems, implementing a full UI pipeline, creating shaders for readability, and ensuring asset integration between DCC tools and Unreal Engine.",
 
-    image: "/menus/coa.webp",
+    image: "/projects/crowns/hero.webp",
     accent: "#d85b19",
     infoBg: "#21492e",
     duration: "8 Months",
@@ -142,7 +142,7 @@ export const crownsOfAnchors: ProjectData = {
         image: "/projects/crowns/ui.webp",
         breakdownStyle: "technical",
         breakdown: {
-          video: "/projects/crowns/videos/ui.mp4",
+          // MISSING FILE: video: "/projects/crowns/videos/ui.mp4",
           notes: [
             "Full UI pipeline from concept to implementation",
             "Blueprint-based logic and state handling",
@@ -150,6 +150,11 @@ export const crownsOfAnchors: ProjectData = {
             "Built modular helper systems",
           ],
           steps: [
+            {
+              image: "/projects/crowns/prototyping.webp",
+              label: "Prototype",
+              caption: "In-game prototype with squad UI.",
+            },
             {
               image: "/projects/crowns/ui-concepts.jpg",
               label: "Concept",
@@ -203,42 +208,23 @@ export const crownsOfAnchors: ProjectData = {
         image: "/projects/crowns/nodes.png",
         breakdownStyle: "technical",
         breakdown: {
-          video: "/projects/crowns/videos/nodes.mp4",
+          // MISSING FILE: video: "/projects/crowns/videos/nodes.mp4",
           notes: [
             "Nodes represent gameplay events",
             "Custom shaders and VFX per node",
             "Dissolve interaction system",
           ],
           steps: [
+              // MISSING FILE step: "/projects/crowns/nodes-types.png" (Combat Node Types / Gameplay nodes.)
+              // MISSING FILE step: "/projects/crowns/nodes-dissolve.png" (Normal Node Types / Dissolve effect.)
+              // MISSING FILE step: "/projects/crowns/nodes-types.png" (Node Types / Gameplay nodes.)
+              // MISSING FILE step: "/projects/crowns/nodes-dissolve.png" (Interaction / Dissolve effect.)
+              // MISSING FILE step: "/projects/crowns/nodes-types.png" (Node Types / Gameplay nodes.)
+              // MISSING FILE step: "/projects/crowns/nodes-dissolve.png" (Interaction / Dissolve effect.)
             {
-              video: "/projects/crowns/nodes-types.png",
-              label: "Combat Node Types",
-              caption: "Gameplay nodes.",
-            },
-            {
-              video: "/projects/crowns/nodes-dissolve.png",
-              label: "Normal Node Types",
-              caption: "Dissolve effect.",
-            },
-            {
-              video: "/projects/crowns/nodes-types.png",
-              label: "Node Types",
-              caption: "Gameplay nodes.",
-            },
-            {
-              video: "/projects/crowns/nodes-dissolve.png",
-              label: "Interaction",
-              caption: "Dissolve effect.",
-            },
-            {
-              video: "/projects/crowns/nodes-types.png",
-              label: "Node Types",
-              caption: "Gameplay nodes.",
-            },
-            {
-              video: "/projects/crowns/nodes-dissolve.png",
-              label: "Interaction",
-              caption: "Dissolve effect.",
+              image: "/projects/crowns/Meadow BoardSpace.jpg",
+              label: "Board Space Concepts",
+              caption: "Battle, basic, shop and border spaces.",
             },
           ],
         },
@@ -253,23 +239,15 @@ export const crownsOfAnchors: ProjectData = {
         image: "/projects/crowns/shader.webp",
         breakdownStyle: "technical",
         breakdown: {
-          video: "/projects/crowns/videos/shaders.mp4",
+          // MISSING FILE: video: "/projects/crowns/videos/shaders.mp4",
           notes: [
             "Occlusion mask for visibility",
             "Distance fade for clarity",
             "Reusable material systems",
           ],
           steps: [
-            {
-              image: "/projects/crowns/occlusion.png",
-              label: "Occlusion",
-              caption: "Character visibility.",
-            },
-            {
-              image: "/projects/crowns/fade-distance.png",
-              label: "Fade",
-              caption: "Distance-based fading.",
-            },
+              // MISSING FILE step: "/projects/crowns/occlusion.png" (Occlusion / Character visibility.)
+              // MISSING FILE step: "/projects/crowns/fade-distance.png" (Fade / Distance-based fading.)
           ],
         },
       },
@@ -283,22 +261,33 @@ export const crownsOfAnchors: ProjectData = {
         image: "/projects/crowns/environment.webp",
         breakdownStyle: "technical",
         breakdown: {
-          video: "/projects/crowns/videos/environment.mp4",
+          // MISSING FILE: video: "/projects/crowns/videos/environment.mp4",
           notes: [
             "Hand-painted textures",
             "Foliage assets",
             "Distance tiling and cell bombing",
           ],
           steps: [
-            {
-              image: "/projects/crowns/environment-textures.png",
-              label: "Textures",
-              caption: "Stylized materials.",
-            },
+              // MISSING FILE step: "/projects/crowns/environment-textures.png" (Textures / Stylized materials.)
             {
               image: "/projects/crowns/cell-bombing.png",
               label: "Cell Bombing",
               caption: "Break repetition.",
+            },
+            {
+              image: "/projects/crowns/distance-tiling.png",
+              label: "Distance Tiling",
+              caption: "With and without distance tiling.",
+            },
+            {
+              image: "/projects/crowns/materials.png",
+              label: "Materials",
+              caption: "Grass, dirt and wood materials.",
+            },
+            {
+              image: "/projects/crowns/environment.png",
+              label: "Environment",
+              caption: "Stylized environment scene.",
             },
           ],
         },
@@ -313,23 +302,15 @@ export const crownsOfAnchors: ProjectData = {
         image: "/projects/crowns/characters.webp",
         breakdownStyle: "technical",
         breakdown: {
-          video: "/projects/crowns/videos/character-pipeline.mp4",
+          // MISSING FILE: video: "/projects/crowns/videos/character-pipeline.mp4",
           notes: [
             "Modeled and rigged characters",
             "Animated Mage class",
             "Integrated and optimized assets",
           ],
           steps: [
-            {
-              image: "/projects/crowns/rigging.png",
-              label: "Rigging",
-              caption: "Character rigs.",
-            },
-            {
-              image: "/projects/crowns/animation.png",
-              label: "Animation",
-              caption: "Gameplay animation.",
-            },
+              // MISSING FILE step: "/projects/crowns/rigging.png" (Rigging / Character rigs.)
+              // MISSING FILE step: "/projects/crowns/animation.png" (Animation / Gameplay animation.)
           ],
         },
       },
@@ -340,21 +321,17 @@ export const crownsOfAnchors: ProjectData = {
         title: "Camera Systems",
         text:
           "Smooth camera movement, zoom, and collision handling.",
-        image: "/projects/crowns/camera.png",
+        // MISSING FILE: image: "/projects/crowns/camera.png",
         breakdownStyle: "technical",
         breakdown: {
-          video: "/projects/crowns/videos/camera.mp4",
+          // MISSING FILE: video: "/projects/crowns/videos/camera.mp4",
           notes: [
             "Click-to-move camera",
             "Zoom functionality",
             "Collision smoothing",
           ],
           steps: [
-            {
-              image: "/projects/crowns/camera-move.png",
-              label: "Movement",
-              caption: "Smooth transitions.",
-            },
+              // MISSING FILE step: "/projects/crowns/camera-move.png" (Movement / Smooth transitions.)
           ],
         },
       },
