@@ -72,25 +72,25 @@ export const whiskeyBusiness: Project = {
                 "The four playable characters shown together to highlight silhouette, scale, and personality within a unified style.",
             },
             {
-              image: "/projects/whiskey/rig.png",
+              image: "/projects/whiskey/rig.webp",
               label: "Shared Rig",
               caption:
                 "A generic rig structure reused across all characters to ensure animation compatibility and reduce duplication.",
             },
             {
-              image: "/projects/whiskey/shared-animation.png",
+              image: "/projects/whiskey/shared-animation.webp",
               label: "Animation Reuse",
               caption:
                 "The same animation set applied across multiple characters, demonstrating the effectiveness of the shared rig pipeline.",
             },
             {
-              image: "/projects/whiskey/character-pipeline.png",
+              image: "/projects/whiskey/character-pipeline.webp",
               label: "Character Pipeline",
               caption:
                 "Example pipeline for one character, from modeling and UVs to texturing, rigging, and final in-engine result.",
             },
             {
-              image: "/projects/whiskey/final-characters.png",
+              image: "/projects/whiskey/final-characters.webp",
               label: "In-Game Result",
               caption:
                 "Final characters integrated in-engine, showing consistent animation, style, and gameplay readability.",
@@ -115,22 +115,22 @@ export const whiskeyBusiness: Project = {
           ],
           steps: [
             {
-              image: "/projects/whiskey/shader1.png",
+              image: "/projects/whiskey/shader1.webp",
               caption:
                 "Custom toon shading was used to break away from Unreal’s default rendering and better match the cartoon tavern look.",
             },
             {
-              image: "/projects/whiskey/xray.png",
+              image: "/projects/whiskey/xray.webp",
               caption:
                 "The X-ray system reveals characters when they move behind level geometry, helping preserve gameplay readability.",
             },
             {
-              image: "/projects/whiskey/outline.png",
+              image: "/projects/whiskey/outline.webp",
               caption:
                 "Carryable objects are highlighted with an outline effect on overlap to make interactions readable and immediate.",
             },
             {
-              image: "/projects/whiskey/graphs.png",
+              image: "/projects/whiskey/graphs.webp",
               caption:
                 "The Xray, Toon and Outline Post Process Materials, use custom Stencil to render at different passes and allow full control during gameplay. The toon shader allow accessible control on Light and Shadow Colors event at Runtime",
             },
@@ -159,7 +159,7 @@ export const whiskeyBusiness: Project = {
           ],
           steps: [
             {
-              image: "/projects/whiskey/weapons.png",
+              image: "/projects/whiskey/weapons.webp",
               caption:
                 "Weapons were socketed and integrated so they attached cleanly and supported physical interaction during combat.",
             },
@@ -198,17 +198,17 @@ export const whiskeyBusiness: Project = {
           ],
           steps: [
             {
-              image: "/projects/whiskey/dash1.png",
+              image: "/projects/whiskey/dash1.webp",
               caption:
                 "The dash ability added speed, aggression, and responsiveness to the party-brawler combat loop.",
             },
             {
-              image: "/projects/whiskey/anim-notify.png",
+              image: "/projects/whiskey/anim-notify.webp",
               caption:
                 "Animation notifies were used to trigger gameplay events at the correct time during actions such as carrying, throwing, and attacks.",
             },
             {
-              image: "/projects/whiskey/ragdoll-component.png",
+              image: "/projects/whiskey/ragdoll-component.webp",
               caption:
                 "The ragdoll behavior was implemented as a gameplay-supporting system with controlled recovery handling.",
             },
@@ -237,7 +237,7 @@ export const whiskeyBusiness: Project = {
                 "An early level blockout established the tavern layout and informed later refinements to the final playable space.",
             },
             {
-              image: "/projects/whiskey/assets.png",
+              image: "/projects/whiskey/assets.webp",
               caption:
                 "Modular tavern props were created to support the cowboy theme and speed up scene construction.",
             },

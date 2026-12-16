@@ -48,7 +48,7 @@ export default function AboutScreen({ onBack }: Props) {
               {/* image */}
               <div className="relative h-full w-full overflow-hidden rounded-full border border-black/10 bg-[#e8ebe5] shadow-[0_20px_60px_rgba(0,0,0,0.15)]">
                 <img
-                  src="/about/profile.jpeg"
+                  src="/about/profile.webp"
                   alt="Jad Boukentar"
                   className="h-full w-full object-cover transition duration-500 hover:scale-105"
                 />

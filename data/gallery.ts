@@ -22,7 +22,7 @@ export const galleryItems: GalleryItem[] = [
     id: "gallery-03",
     title: "Environment Lookdev",
     type: "Lighting / Atmosphere",
-    image: "/gallery/hero.jpg",
+    image: "/gallery/hero.webp",
   },
   {
     id: "gallery-04",
