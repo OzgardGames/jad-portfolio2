@@ -24,7 +24,7 @@ export default function MainMenu({ onStart }: Props) {
         </button>
 
         <a
-          href="/resume.pdf"
+          href="/Resume.pdf"
           className="text-center text-sm uppercase tracking-widest text-gray-400 hover:text-white"
         >
           Load Resume

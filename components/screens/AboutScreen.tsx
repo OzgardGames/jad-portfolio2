@@ -102,7 +102,7 @@ export default function AboutScreen({ onBack }: Props) {
             {/* BUTTONS */}
             <div className="mt-10 flex flex-wrap justify-center gap-4">
             <a
-              href="/resume.pdf"
+              href="/Resume.pdf"
               className="min-w-[180px] rounded-full bg-[#d85b19] px-6 py-3 text-sm font-semibold uppercase tracking-[0.16em] text-white text-center transition hover:-translate-y-0.5 hover:scale-105"
             >
               Load Resume
@@ -138,15 +138,15 @@ export default function AboutScreen({ onBack }: Props) {
     </p>
 
     <p>
-      I started my career in span <span className="bold text-[#d85b19]">architecture</span> and worked as a project manager, where
+      I started my career in <span className="font-bold text-[#d85b19]">architecture</span> and worked as a project manager, where
       I learned how to think in systems, structure complex ideas, and support a
       team’s needs in production. But that curiosity for games never really left,
       and eventually I decided to go all in, left everything and traveled all the 
-      way from <span className="bold text-[#d85b19]">Morocco</span> to <span className="bold text-[#d85b19]">Canada</span>, to chase a dream.
+      way from <span className="font-bold text-[#d85b19]">Morocco</span> to <span className="font-bold text-[#d85b19]">Canada</span>, to chase a dream.
     </p>
 
     <p>
-      I joined <span className="bold text-[#d85b19]">Algonquin College</span> through the programming path and graduated with
+      I joined <span className="font-bold text-[#d85b19]">Algonquin College</span> through the programming path and graduated with
       an excellent academic record. That gave me a strong technical foundation and
       shaped how I approach development: writing clean, readable code and always
       thinking about the people who will use it.
