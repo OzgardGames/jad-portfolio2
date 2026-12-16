@@ -80,7 +80,7 @@ export const whispers: Project = {
         title: "Level Blockout & Atmosphere",
         text:
           "Level prototype used to test tension, readability, scale, and mood inside a stealth-focused environment.",
-        image: "/projects/whispers/scene1.png",
+        image: "/projects/whispers/scene1.webp",
         breakdownStyle: "technical",
         breakdown: {
           video: "/projects/whispers/videos/blockout.mp4",
@@ -91,22 +91,22 @@ export const whispers: Project = {
           ],
           steps: [
             {
-              image: "/projects/whispers/scene1.png",
+              image: "/projects/whispers/scene1.webp",
               caption:
                 "Early view of the house’s central space, used to explore composition, darkness, and visual guidance.",
             },
             {
-              image: "/projects/whispers/scene4.png",
+              image: "/projects/whispers/scene4.webp",
               caption:
                 "A wider shot of the central space showing the overall state of the area and its intended mood.",
             },
             {
-              image: "/projects/whispers/scene2.png",
+              image: "/projects/whispers/scene2.webp",
               caption:
                 "A second blockout area used to test navigation, atmosphere, and architectural readability.",
             },
             {
-              image: "/projects/whispers/scene3.png",
+              image: "/projects/whispers/scene3.webp",
               caption:
                 "A third blockout area designed for a puzzle sequence with a more claustrophobic atmosphere.",
             },

@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { projects, type BreakdownStep } from "@/data/projects";
+import LazyVideo from "@/components/LazyVideo";
 
 type Props = {
   projectId: string;
@@ -154,13 +155,11 @@ export default function ProjectDetailScreen({ projectId, onBack }: Props) {
   ) => {
     if (step.video) {
       return (
-        <video
+        <LazyVideo
           src={step.video}
           autoPlay
-          muted
           loop
-          playsInline
-          preload="auto"
+          label={alt}
           className={className}
         />
       );
@@ -493,12 +492,11 @@ export default function ProjectDetailScreen({ projectId, onBack }: Props) {
                                 transition={{ duration: 0.35, delay: 0.05 }}
                                 className="overflow-hidden rounded-[1.5rem] border border-black/10 bg-black shadow-[0_10px_30px_rgba(0,0,0,0.08)]"
                               >
-                                <video
+                                <LazyVideo
                                   src={section.breakdown.video}
                                   controls
-                                  muted
                                   loop={sectionBreakdownStyle === "visual"}
-                                  playsInline
+                                  label={section.title}
                                   className="h-full w-full"
                                 />
 
@@ -764,13 +762,11 @@ export default function ProjectDetailScreen({ projectId, onBack }: Props) {
                   >
                     <div className="relative">
                       {lightbox.items[lightbox.index].video ? (
-                        <video
-                          src={lightbox.items[lightbox.index].video}
+                        <LazyVideo
+                          src={lightbox.items[lightbox.index].video!}
                           autoPlay
-                          muted
                           loop
-                          playsInline
-                          preload="auto"
+                          label={lightbox.title}
                           className="max-h-[78vh] w-full object-contain bg-black"
                         />
                       ) : (

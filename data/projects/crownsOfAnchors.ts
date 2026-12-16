@@ -74,67 +74,67 @@ export const crownsOfAnchors: Project = {
           ],
           steps: [
             {
-              image: "/projects/crowns/art-guide.png",
+              image: "/projects/crowns/art-guide.webp",
               label: "Art Guide",
               caption: "Defined visual direction for the team.",
             },
             {
-              image: "/projects/crowns/story-tutorial.png",
+              image: "/projects/crowns/story-tutorial.webp",
               label: "Concept Art",
               caption: "Established visual identity.",
             },
             {
-              image: "/projects/crowns/moodboards.png",
+              image: "/projects/crowns/moodboards.webp",
               label: "Concept Art",
               caption: "Established visual identity.",
             },
             {
-              image: "/projects/crowns/color-palette.png",
+              image: "/projects/crowns/color-palette.webp",
               label: "Concept Art",
               caption: "Established visual identity.",
             },
             {
-              image: "/projects/crowns/ui-concept.jpg",
+              image: "/projects/crowns/ui-concept.webp",
               label: "Concept Art",
               caption: "Established visual identity.",
             },
             {
-              image: "/projects/crowns/combatui-concept.jpg",
+              image: "/projects/crowns/combatui-concept.webp",
               label: "Concept Art",
               caption: "Established visual identity.",
             },
             {
-              image: "/projects/crowns/character-concept.jpg",
+              image: "/projects/crowns/character-concept.webp",
               label: "Concept Art",
               caption: "Established visual identity.",
             },
             {
-              image: "/projects/crowns/map-concept.jpg",
+              image: "/projects/crowns/map-concept.webp",
               label: "Concept Art",
               caption: "Established visual identity.",
             },
             {
-              image: "/projects/crowns/map-detailed.jpg",
+              image: "/projects/crowns/map-detailed.webp",
               label: "Concept Art",
               caption: "Established visual identity.",
             },
             {
-              image: "/projects/crowns/weapons-concept.jpg",
+              image: "/projects/crowns/weapons-concept.webp",
               label: "Concept Art",
               caption: "Established visual identity.",
             },
             {
-              image: "/projects/crowns/anchor-concept.jpg",
+              image: "/projects/crowns/anchor-concept.webp",
               label: "Concept Art",
               caption: "Established visual identity.",
             },
             {
-              image: "/projects/crowns/anchor-detailed.jpg",
+              image: "/projects/crowns/anchor-detailed.webp",
               label: "Concept Art",
               caption: "Established visual identity.",
             },
             {
-              image: "/projects/crowns/board-concept.jpg",
+              image: "/projects/crowns/board-concept.webp",
               label: "Concept Art",
               caption: "Established visual identity.",
             },
@@ -164,12 +164,12 @@ export const crownsOfAnchors: Project = {
               caption: "In-game prototype with squad UI.",
             },
             {
-              image: "/projects/crowns/ui-concepts.jpg",
+              image: "/projects/crowns/ui-concepts.webp",
               label: "Concept",
               caption: "UI direction and layout.",
             },
             {
-              image: "/projects/crowns/ui-blueprints.png",
+              image: "/projects/crowns/ui-blueprints.webp",
               label: "Logic",
               caption: "Blueprint UI systems.",
             },
@@ -212,7 +212,7 @@ export const crownsOfAnchors: Project = {
         title: "Board System & Node Interactions",
         text:
           "Node-based gameplay system with visual feedback, shaders, and proximity-based interactions.",
-        image: "/projects/crowns/nodes.png",
+        image: "/projects/crowns/nodes.webp",
         breakdownStyle: "technical",
         breakdown: {
           // MISSING FILE: video: "/projects/crowns/videos/nodes.mp4",
@@ -229,7 +229,7 @@ export const crownsOfAnchors: Project = {
               // MISSING FILE step: "/projects/crowns/nodes-types.png" (Node Types / Gameplay nodes.)
               // MISSING FILE step: "/projects/crowns/nodes-dissolve.png" (Interaction / Dissolve effect.)
             {
-              image: "/projects/crowns/Meadow BoardSpace.jpg",
+              image: "/projects/crowns/Meadow BoardSpace.webp",
               label: "Board Space Concepts",
               caption: "Battle, basic, shop and border spaces.",
             },
@@ -275,22 +275,22 @@ export const crownsOfAnchors: Project = {
           steps: [
               // MISSING FILE step: "/projects/crowns/environment-textures.png" (Textures / Stylized materials.)
             {
-              image: "/projects/crowns/cell-bombing.png",
+              image: "/projects/crowns/cell-bombing.webp",
               label: "Cell Bombing",
               caption: "Break repetition.",
             },
             {
-              image: "/projects/crowns/distance-tiling.png",
+              image: "/projects/crowns/distance-tiling.webp",
               label: "Distance Tiling",
               caption: "With and without distance tiling.",
             },
             {
-              image: "/projects/crowns/materials.png",
+              image: "/projects/crowns/materials.webp",
               label: "Materials",
               caption: "Grass, dirt and wood materials.",
             },
             {
-              image: "/projects/crowns/environment.png",
+              image: "/projects/crowns/environment.webp",
               label: "Environment",
               caption: "Stylized environment scene.",
             },
